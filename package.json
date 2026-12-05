@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@gensyn-ai/gensyn-delphi-sdk": "^2.6.2",
+    "dotenv": "^16.4.5"
+  },
+  "description": "Evidence-mining agent for the Gensyn Agent Arena Competition on Delphi: researched, dated, sourced facts go in, evidence goes to live prediction markets.",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "license": "MIT",
+  "name": "delphi-evidence-miner",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "mine": "tsx src/mine.ts",
+    "pick": "tsx src/pick.ts",
+    "start": "npm run mine"
+  },
+  "version": "0.1.0",
+  "type": "module"
+}
